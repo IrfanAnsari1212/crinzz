@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>12 Wishes for You ✨</title>
+
+    <!-- Mobile friendly -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Background music -->
+    <audio id="bgMusic" src="assets/music.mpeg" loop></audio>
+
+    <div class="container">
+      <!-- START SCREEN -->
+      <div class="start-screen" id="startScreen">
+        <h1 class="title">✨ 12 Wishes for You ✨</h1>
+        <p class="subtitle">A few quiet hopes for the year ahead</p>
+        <button onclick="startWishes()">Start the New Year</button>
+      </div>
+
+      <!-- WISH SCREEN -->
+      <div class="wish-screen hidden" id="wishScreen">
+        <div class="bg-layer" id="bgLayer"></div>
+        <div class="wish-text" id="wishText"></div>
+        <button id="replayBtn" class="replay hidden" onclick="replayWishes()">
+          Replay ✨
+        </button>
+      </div>
+    </div>
+
+    <!-- Snowfall container -->
+    <div class="snow"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
